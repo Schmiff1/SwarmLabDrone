@@ -1,0 +1,1 @@
+PX4_GZ_WORLD=baylands make px4_sitl gz_standard_vtol
